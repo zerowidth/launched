@@ -19,6 +19,7 @@ primary_region = "dfw"
   internal_port = 8080
   force_https = true
   auto_stop_machines = "suspend"
+  min_machines_running = 0
   max_machines_running = 1
 
 [[mounts]]
