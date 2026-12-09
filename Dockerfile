@@ -1,4 +1,4 @@
-ARG GO_VERSION=1.26.5
+ARG GO_VERSION=1.27.4
 FROM golang:${GO_VERSION}-trixie AS builder
 
 WORKDIR /usr/src/app
@@ -9,7 +9,7 @@ RUN go build -v -o /launched .
 
 FROM debian:trixie-slim AS litestream
 
-ARG LITESTREAM_VERSION=0.5.3
+ARG LITESTREAM_VERSION=0.5.20
 ADD https://github.com/benbjohnson/litestream/releases/download/v${LITESTREAM_VERSION}/litestream-${LITESTREAM_VERSION}-linux-x86_64.tar.gz /tmp/litestream.tar.gz
 RUN tar -C /usr/local/bin -xzf /tmp/litestream.tar.gz && \
   rm /tmp/litestream.tar.gz

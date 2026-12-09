@@ -4,8 +4,8 @@ primary_region = "dfw"
 
 [build]
   [build.args]
-    GO_VERSION = '1.26.5'
-    LITESTREAM_VERSION = '0.5.0'
+    GO_VERSION = '1.27.4'
+    LITESTREAM_VERSION = '0.5.20'
 
 [processes]
   server = "launched --listen-address 0.0.0.0:8080 --db-path /data/launched.db"
