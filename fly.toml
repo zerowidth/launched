@@ -1,6 +1,6 @@
 # https://fly.io/docs/reference/configuration/
 app = "launched"
-primary_region = "dfw"
+primary_region = "sjc"
 
 [build]
   [build.args]
